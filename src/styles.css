@@ -649,6 +649,91 @@
   text-transform: uppercase;
 }
 
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid color-mix(in oklab, var(--neon) 45%, transparent);
+  background:
+    radial-gradient(ellipse at 50% 0%, color-mix(in oklab, var(--neon) 13%, transparent), transparent 48%),
+    var(--background);
+}
+
+.developer-sign {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  max-width: 1500px;
+  margin: 0 auto clamp(2.5rem, 6vw, 4.5rem);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid color-mix(in oklab, var(--neon) 60%, transparent);
+  background:
+    linear-gradient(90deg, transparent, color-mix(in oklab, var(--neon) 8%, transparent), transparent),
+    repeating-linear-gradient(0deg, transparent 0, transparent 3px, color-mix(in oklab, var(--background) 80%, transparent) 4px);
+  box-shadow:
+    0 0 0 4px var(--background),
+    0 0 0 5px color-mix(in oklab, var(--electric) 35%, transparent),
+    0 0 45px color-mix(in oklab, var(--neon) 15%, transparent);
+}
+
+.developer-sign-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--neon));
+  box-shadow: 0 0 10px color-mix(in oklab, var(--neon) 65%, transparent);
+}
+
+.developer-sign-line:last-child {
+  background: linear-gradient(90deg, var(--neon), transparent);
+}
+
+.developer-sign-content {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.developer-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: clamp(3.5rem, 6vw, 5rem);
+  height: clamp(3.5rem, 6vw, 5rem);
+  color: var(--acid);
+  border: 2px solid var(--acid);
+  transform: rotate(45deg);
+  box-shadow:
+    5px 5px 0 color-mix(in oklab, var(--neon) 70%, transparent),
+    0 0 20px color-mix(in oklab, var(--acid) 18%, transparent);
+}
+
+.developer-emblem svg {
+  width: 55%;
+  height: 55%;
+  transform: rotate(-45deg);
+}
+
+.developer-kicker {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: var(--acid);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.developer-name {
+  font-family: var(--font-metal);
+  font-size: clamp(2rem, 5vw, 5.25rem);
+  line-height: 0.95;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+  filter: drop-shadow(0.045em 0.055em 0 var(--neon)) drop-shadow(-0.015em -0.01em 0 var(--electric));
+}
+
 @keyframes hero-enter {
   from {
     opacity: 0;
@@ -719,6 +804,35 @@
 
   .hero-title {
     font-size: clamp(5rem, 25vw, 7.5rem);
+  }
+
+  .developer-sign {
+    padding: 1.5rem 1rem;
+  }
+
+  .developer-sign-line {
+    display: none;
+  }
+
+  .developer-sign-content {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+  }
+
+  .developer-emblem {
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+
+  .developer-kicker {
+    font-size: 0.58rem;
+    letter-spacing: 0.22em;
+  }
+
+  .developer-name {
+    font-size: clamp(1.75rem, 8.5vw, 2.6rem);
+    white-space: normal;
   }
 
   .photo-stamp {
