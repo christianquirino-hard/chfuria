@@ -90,7 +90,7 @@ const tourDates = [
   {
     day: "16",
     month: "JAN",
-    city: "Fortaleza, CE",
+    city: "São Paulo, SP",
     venue: "Galpão 84",
     status: "Abertura da turnê",
   },
@@ -244,7 +244,7 @@ function Index() {
             <div className="max-w-3xl hero-enter">
               <div className="mb-7 flex items-center gap-3 font-mono text-[11px] font-bold tracking-[0.25em] text-acid uppercase sm:text-xs">
                 <Zap className="size-4 fill-acid" aria-hidden="true" />
-                Fortaleza • Desde 1984
+                São Paulo • Desde 1984
               </div>
 
               <h1 id="hero-title" className="hero-title" aria-label="Fúria de Aço">
@@ -334,7 +334,7 @@ function Index() {
                   />
                   <div className="photo-caption">
                     <span>Arquivo FA_004 / Show 127</span>
-                    <span>Fortaleza • 1986</span>
+                    <span>São Paulo • 1986</span>
                   </div>
                 </div>
                 <div className="photo-stamp" aria-hidden="true">
@@ -350,7 +350,7 @@ function Index() {
                   <span className="block text-neon">esquecidos.</span>
                 </h2>
                 <p className="mt-8 text-lg leading-relaxed text-muted-foreground">
-                  A Fúria de Aço nasceu em uma garagem na zona leste de Fortaleza, no verão de 1984.
+                  A Fúria de Aço nasceu em uma garagem na zona leste de São Paulo, no verão de 1984.
                   Eram quatro amigos, dois amplificadores emprestados e uma vontade impossível de
                   conter: fazer o chão tremer.
                 </p>
@@ -478,7 +478,7 @@ function Index() {
                     />
                   </summary>
                   <p className="mt-5 max-w-xl leading-relaxed text-muted-foreground">
-                    Gravado no Estúdio Trovão, Fortaleza. Produção de Caio Andrade e Fúria de Aço. A
+                    Gravado no Estúdio Trovão, São Paulo. Produção de Caio Andrade e Fúria de Aço. A
                     voz de “Olhos do Trovão” foi captada em uma única tomada; os ruídos de chuva em
                     “Além da Meia-Noite” vieram da tempestade que interrompeu a última noite de
                     gravação.
